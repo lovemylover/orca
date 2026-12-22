@@ -1,0 +1,40 @@
+src/shared/plugins/workers/plugin-host-api.ts
+  s_8c991ba133845e::t_53beda01cd0584 8
+src/renderer/src/i18n/locales/en.json
+  s_8c991ba133845e::t_08905e89874511 1730-1731
+src/shared/plugins/capabilities/plugin-capabilities.ts
+  s_8c991ba133845e::t_6ceed2709e6ed2 43
+examples/plugins/custom-acp/src/panel.tsx
+  s_8c991ba133845e::t_53beda01cd0584 22-38,41,58
+src/shared/plugins/workers/plugin-host-frame-methods.ts
+  s_8c991ba133845e::t_53beda01cd0584 1-12
+src/shared/agent-launch/permissions/agent-chat-permission-support.test.ts
+  s_8c991ba133845e::t_9efcca8710bcba 60
+  s_8c991ba133845e::t_9315902c84883f 38-39
+src/shared/plugins/workers/plugin-host-api-custom-acp.ts
+  s_8c991ba133845e::t_57edc7ac0f3ea0 2,5-13
+  s_8c991ba133845e::t_88e17a27cdcbbc 14-15
+src/main/plugins/workers/host-api/plugin-host-custom-acp-binding.test.ts
+  s_8c991ba133845e::t_53beda01cd0584 19-27
+src/main/plugins/workers/host-api/plugin-host-custom-acp-binding.ts
+  s_8c991ba133845e::t_57edc7ac0f3ea0 2,7-11
+  s_8c991ba133845e::t_33ec8bd2fa6c5d 13
+docs/schemas/plugins/orca-plugin.v2.schema.json
+  s_8c991ba133845e::t_681a7f90099abd 1725
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "1b859b4395ad6f379d4b4d525b45c5735c481609",
+  "prompts": {},
+  "sessions": {
+    "s_8c991ba133845e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282df-69f6-7ea1-855b-4ab563a67f66",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "波儿与傲天 <oncwnuKk9-5XKqllib125Sk_K4Hg@git.weixin.qq.com>"
+    }
+  }
+}
