@@ -1,9 +1,11 @@
+/* eslint-disable max-lines -- Why: the host API table is the single source of truth for plugin methods and generated typings. */
 import { z } from 'zod'
 import type { PluginSurface } from '../frames/plugin-protocol'
 import * as stored from './plugin-host-api-storage-schemas'
 import { PLUGIN_PANEL_BRIDGE_API } from './plugin-host-api-panel-methods'
 import { PLUGIN_WORKER_ACTIONS_API } from './plugin-host-api-worker-actions'
 import { PLUGIN_EDITOR_TYPOGRAPHY_API } from './plugin-host-api-editor-typography'
+import { PLUGIN_CUSTOM_ACP_API } from './plugin-host-api-custom-acp'
 import {
   PLUGIN_TERMINAL_ID_MAX_LENGTH,
   pluginWorkspaceContextSchema
@@ -151,6 +153,7 @@ export const PLUGIN_HOST_API = {
     params: notificationsShowParams,
     result: notificationsShowResult
   }),
+  ...PLUGIN_CUSTOM_ACP_API,
   'storage.get': spec({
     summary: "Reads a JSON value from the plugin's private store; null when absent.",
     since: 0,
@@ -326,7 +329,6 @@ export function pluginHostMethodsFor(surface: PluginSurface, allowProposed = fal
   })
 }
 
-/** A frame's methods: user-gesture methods only where Orca can verify the gesture (a guest). */
 export function pluginFrameMethodsFor(
   surface: 'panel' | 'editor',
   isolatedGuest: boolean

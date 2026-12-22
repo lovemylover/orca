@@ -28,6 +28,7 @@ import {
   withoutWindowsDriveMountDirs
 } from '../../wsl/filesystem/wsl-guest-windows-drive-path'
 import { STRUCTURED_CHILD_ENV_TO_DELETE } from '../../runtime/agent-session/environment/structured-session-child-env'
+import { customAcpInvocation } from '../../custom-acp/custom-acp-launch-spec'
 import type {
   AcpHostBackendInput,
   AcpHostBackendSettings,
@@ -61,6 +62,9 @@ export function resolveAcpLaunchCommand(
       }
     )
   const { managedRuntime } = spec
+  if (spec.agent === 'custom-acp') {
+    return customAcpInvocation(resolve(pathEnv))
+  }
   if (!managedRuntime || hasExplicitTuiLaunchCommand(settings, spec.agent)) {
     return resolve(pathEnv)
   }
@@ -102,6 +106,9 @@ export async function resolveAcpLaunchCommandAsync(
       }
     )
   const { managedRuntime } = spec
+  if (spec.agent === 'custom-acp') {
+    return customAcpInvocation(await resolve(pathEnv))
+  }
   if (!managedRuntime || hasExplicitTuiLaunchCommand(settings, spec.agent)) {
     return resolve(pathEnv)
   }
