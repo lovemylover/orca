@@ -40,7 +40,7 @@ export const PLUGIN_CAPABILITY_SINCE: Record<PluginCapabilityKind, string> = {
   'workspace:write': PLUGIN_HOST_ACTIONS_SINCE,
   'agent:read': PLUGIN_MANIFEST_V2_SINCE,
   'agent:launch': PLUGIN_HOST_ACTIONS_SINCE,
-  'agent:configure': PLUGIN_HOST_ACTIONS_SINCE,
+  'agent:configure': '1.4.260',
   'terminal:send': PLUGIN_SCHEMA_SINCE_V1,
   'terminal:read': PLUGIN_HOST_ACTIONS_SINCE,
   'notifications:show': PLUGIN_SCHEMA_SINCE_V1,

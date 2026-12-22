@@ -16,7 +16,15 @@ it('reads and updates only the Custom ACP command override', async () => {
           return { settings: { agentCmdOverrides: command ? { 'custom-acp': command } : {} } }
         }
         if (method === 'settings.mutateAgentLaunch') {
-          command = (params as { value: string }).value || undefined
+          if (
+            typeof params !== 'object' ||
+            params === null ||
+            !('value' in params) ||
+            typeof params.value !== 'string'
+          ) {
+            throw new Error('invalid agent launch mutation')
+          }
+          command = params.value || undefined
           return { settings: { agentCmdOverrides: command ? { 'custom-acp': command } : {} } }
         }
         throw new Error(`unexpected runtime method: ${method}`)

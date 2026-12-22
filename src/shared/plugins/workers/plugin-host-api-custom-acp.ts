@@ -1,15 +1,18 @@
 import { z } from 'zod'
+import { lazyZodSchema } from '../../schema/lazy-zod-schema'
 import { WORKER_ONLY, spec } from './plugin-host-method-spec'
 
-const customAcpCommandParams = z.strictObject({
-  /** Omit to read the current command. Pass null to clear it. */
-  command: z
-    .string()
-    .max(8 * 1024)
-    .nullable()
-    .optional()
-})
-const customAcpCommandResult = z.object({ command: z.string().nullable() })
+const customAcpCommandParams = lazyZodSchema(() =>
+  z.strictObject({
+    /** Omit to read the current command. Pass null to clear it. */
+    command: z
+      .string()
+      .max(8 * 1024)
+      .nullable()
+      .optional()
+  })
+)
+const customAcpCommandResult = lazyZodSchema(() => z.object({ command: z.string().nullable() }))
 
 export const PLUGIN_CUSTOM_ACP_API = {
   'agent.configureCustomAcp': spec({

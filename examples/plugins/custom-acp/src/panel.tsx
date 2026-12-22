@@ -19,9 +19,26 @@ const configured = atom('custom-acp.configured', false)
 
 type CommandResult = { command: string | null }
 
+function isCommandResult(value: unknown): value is CommandResult {
+  return (
+    typeof value === 'object' &&
+    value !== null &&
+    'command' in value &&
+    (typeof value.command === 'string' || value.command === null)
+  )
+}
+
+async function requestCommandResult(name: string, input: unknown): Promise<CommandResult> {
+  const result: unknown = await plugin.request(name, input)
+  if (!isCommandResult(result)) {
+    throw new Error('Custom ACP returned an invalid command setting.')
+  }
+  return result
+}
+
 async function loadCommand(): Promise<void> {
   try {
-    const result = (await plugin.request('custom-acp.read', {})) as CommandResult
+    const result = await requestCommandResult('custom-acp.read', {})
     set(command, result.command ?? '')
     set(configured, Boolean(result.command))
     set(status, result.command ? '已读取当前命令。' : '尚未配置命令。')
@@ -38,7 +55,7 @@ async function saveCommand(): Promise<void> {
   }
   set(status, '正在保存…')
   try {
-    const result = (await plugin.request('custom-acp.write', { command: value })) as CommandResult
+    const result = await requestCommandResult('custom-acp.write', { command: value })
     set(command, result.command ?? '')
     set(configured, Boolean(result.command))
     set(status, '已保存。现在可在聊天中选择 Custom ACP。')

@@ -1,13 +1,16 @@
 import { z } from 'zod'
+import { lazyZodSchema } from '../../../../shared/schema/lazy-zod-schema'
 import { PLUGIN_CUSTOM_ACP_API } from '../../../../shared/plugins/workers/plugin-host-api-custom-acp'
 import { bind, type BoundPluginHostMethod } from './plugin-host-method-bind'
 import { pluginHostRpc as rpc, type PluginRuntimeRpc } from './plugin-host-runtime-call'
 
-const agentLaunchSettingsAnswer = z.object({
-  settings: z.object({
-    agentCmdOverrides: z.record(z.string(), z.string()).optional()
+const agentLaunchSettingsAnswer = lazyZodSchema(() =>
+  z.object({
+    settings: z.object({
+      agentCmdOverrides: z.record(z.string(), z.string()).optional()
+    })
   })
-})
+)
 
 const readCustomAcpCommand = async (
   call: PluginRuntimeRpc,
