@@ -1,0 +1,93 @@
+src/main/plugins/workers/host-api/plugin-host-method-bindings.ts
+  s_8c991ba133845e::t_8e4a6350d8268a 33,282-283
+src/shared/plugins/workers/plugin-host-api.ts
+  s_8c991ba133845e::t_8e4a6350d8268a 8,156
+  s_8c991ba133845e::t_31b82ecefac23c 1
+src/main/acp/launch/acp-launch-registry.ts
+  s_8c991ba133845e::t_a1aca677ab41c6 53,202
+src/shared/agent-status/identity/agent-kind.ts
+  s_8c991ba133845e::t_569553bf976da9 54,58-60
+src/shared/agent-launch/catalog/tui-agent-selection.ts
+  s_8c991ba133845e::t_52065763048337 71-72
+src/shared/agent-launch/permissions/agent-chat-permission-support.ts
+  s_8c991ba133845e::t_cc5a9dadefcf7d 59-60,100-101
+src/shared/bots/bot-agents.ts
+  s_8c991ba133845e::t_24f82f857c5484 33-34
+src/shared/plugins/capabilities/plugin-capabilities.ts
+  s_8c991ba133845e::t_60ec8008b244a6 21,43,87
+examples/plugins/custom-acp/orca-plugin.json
+  s_8c991ba133845e::t_bf7f6ffc380f4d 1-7,9-23
+  s_8c991ba133845e::t_4dcfbd3e7fab1f 8
+examples/plugins/custom-acp/worker/main.mjs
+  s_8c991ba133845e::t_bf7f6ffc380f4d 9-10,13-18,21-23,26-27
+  s_8c991ba133845e::t_713f02cb859c54 1-8,11-12,19-20,24-25
+src/main/acp/launch/acp-launch-command.ts
+  s_8c991ba133845e::t_24f82f857c5484 31,65-67,109-111
+examples/plugins/custom-acp/src/panel.tsx
+  s_8c991ba133845e::t_da47d33ad17d4f 90
+  s_8c991ba133845e::t_bf7f6ffc380f4d 1-89,91-98
+  s_8c991ba133845e::t_36b8e9e0ee73ff 99
+src/shared/native-chat/input/commands/native-chat-agent-profiles.ts
+  s_8c991ba133845e::t_87b9ea4770fafd 166-167
+examples/plugins/custom-acp/tsconfig.json
+  s_8c991ba133845e::t_242cd9ebf159d0 1-4
+src/main/plugins/workers/host-api/plugin-host-custom-acp-binding.test.ts
+  s_8c991ba133845e::t_fa98eab4cb309a 1-48
+  s_8c991ba133845e::t_888ffb001becf8 49-50
+src/shared/skills/installation/skills-cli-agent-keys.ts
+  s_8c991ba133845e::t_5a884550639d13 56-57
+src/main/plugins/workers/host-api/plugin-host-custom-acp-binding.ts
+  s_8c991ba133845e::t_4dcfbd3e7fab1f 32,40
+  s_8c991ba133845e::t_8e4a6350d8268a 1-23,27-31,33-39
+  s_8c991ba133845e::t_65bd246e5468e1 24-26
+resources/plugins/types/orca-host.d.ts
+  s_8c991ba133845e::t_4cc43316f72fbe 55-60
+src/shared/agent-launch/catalog/tui-agent-config.ts
+  s_8c991ba133845e::t_32e616d9fecd65 58
+src/shared/agent-launch/catalog/tui-agent-display-names.ts
+  s_8c991ba133845e::t_52065763048337 51-52
+src/renderer/src/lib/agent-catalog/agent-catalog-entries-secondary.ts
+  s_8c991ba133845e::t_192f4e8678544c 7-11
+  s_8c991ba133845e::t_4ee96db683ca01 6
+examples/plugins/custom-acp/README.md
+  s_8c991ba133845e::t_bf7f6ffc380f4d 1-12
+src/shared/plugins/workers/plugin-host-api-custom-acp.ts
+  s_8c991ba133845e::t_8e4a6350d8268a 1-22
+  s_8c991ba133845e::t_76ca9a4aaccce3 23-25
+  s_8c991ba133845e::t_0bc1d01914eedc 26
+src/shared/agent-launch/catalog/tui-agent.ts
+  s_8c991ba133845e::t_192f4e8678544c 49
+src/main/custom-acp/custom-acp-launch-spec.ts
+  s_8c991ba133845e::t_4810608ca10d01 1,23
+  s_8c991ba133845e::t_a1aca677ab41c6 2-3,6,16-22,24-25,34-40
+  s_8c991ba133845e::t_59fb92d8d24b1a 9
+  s_8c991ba133845e::t_24f82f857c5484 4-5,7-8,10-15,26-33
+src/shared/agent-status/presentation/agent-type-icon-agent.ts
+  s_8c991ba133845e::t_87b9ea4770fafd 53-54
+docs/reference/plugin-catalog.md
+  s_8c991ba133845e::t_489137975a8976 66
+docs/reference/plugin-host-api.md
+  s_8c991ba133845e::t_e2204aaff63578 18,83-90
+docs/reference/plugin-manifest.md
+  s_8c991ba133845e::t_07c223189c94ee 254
+docs/schemas/plugins/orca-catalog.v2.schema.json
+  s_8c991ba133845e::t_78f4c67c3551c4 352,361
+docs/schemas/plugins/orca-plugin.v2.schema.json
+  s_8c991ba133845e::t_34ae792adb4cfa 1705,1725
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "1264e4a13cdc9790729785518e172dec96ec6182",
+  "prompts": {},
+  "sessions": {
+    "s_8c991ba133845e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282df-69f6-7ea1-855b-4ab563a67f66",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "波儿与傲天 <oncwnuKk9-5XKqllib125Sk_K4Hg@git.weixin.qq.com>"
+    }
+  }
+}
