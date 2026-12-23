@@ -33,6 +33,7 @@ import {
   inheritWindowsDiscoveryPath,
   readWindowsDiscoveryPath
 } from '../../pty/environment/windows-app-path'
+import { acpSearchPath } from './acp-launch-search-path'
 import type {
   AcpHostBackendInput,
   AcpHostBackendSettings,
@@ -45,18 +46,6 @@ const withCommandSettingArgs = (spec: AcpLaunchSpec, resolved: StructuredAgentCo
     : resolved
   return spec.agent === 'custom-acp' ? customAcpInvocation(invocation) : invocation
 }
-
-const acpSearchPath = (
-  spec: AcpLaunchSpec,
-  env: Readonly<Record<string, string>>,
-  homePath: string
-) =>
-  [
-    readWindowsDiscoveryPath(env) ?? env.PATH ?? env.Path,
-    ...spec.installDirectories({ env, homePath })
-  ]
-    .filter((entry): entry is string => Boolean(entry))
-    .join(delimiter)
 
 type AcpCommandOptions<R> = {
   commandSettings?: StructuredAgentCommandSettings

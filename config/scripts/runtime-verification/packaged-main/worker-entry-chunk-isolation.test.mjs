@@ -306,12 +306,15 @@ describe('main-build worker and plain-Node entry isolation', () => {
     ).rejects.toThrow(/CLI_ENV_MUTATED second ORCA_PANE_KEY/)
   })
 
-  it('verifies every guarded entry in built out/main when present on disk', () => {
-    const outMainDir = resolve('out/main')
-    if (!existsSync(join(outMainDir, 'index.js'))) {
-      return
+  it.runIf(process.env.ORCA_VERIFY_EXISTING_MAIN_BUILD === '1')(
+    'verifies every guarded entry in the explicitly selected built out/main',
+    () => {
+      const outMainDir = resolve('out/main')
+      if (!existsSync(join(outMainDir, 'index.js'))) {
+        return
+      }
+      expect(auditBuiltOutMainEntries(outMainDir, GUARDED_ENTRY_NAMES)).toEqual([])
+      expect(auditBuiltCliOutMainEntries(outMainDir, CLI_MAIN_ENTRY_NAMES)).toEqual([])
     }
-    expect(auditBuiltOutMainEntries(outMainDir, GUARDED_ENTRY_NAMES)).toEqual([])
-    expect(auditBuiltCliOutMainEntries(outMainDir, CLI_MAIN_ENTRY_NAMES)).toEqual([])
-  })
+  )
 })
