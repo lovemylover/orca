@@ -1,0 +1,19 @@
+config/scripts/runtime-verification/packaged-main/worker-entry-chunk-isolation.test.mjs
+  s_eb82329d24a106::t_e549b4e7932f38 309-317,319
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "db31bff37e41fd9e93d18c8838daf16560e92e46",
+  "prompts": {},
+  "sessions": {
+    "s_eb82329d24a106": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1ff-4e1a-74d3-a2bd-b96c47078593",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "波儿与傲天 <oncwnuKk9-5XKqllib125Sk_K4Hg@git.weixin.qq.com>"
+    }
+  }
+}
