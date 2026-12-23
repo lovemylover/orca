@@ -1,0 +1,23 @@
+src/main/plugins/workers/host-api/plugin-host-custom-acp-binding.test.ts
+  s_8c991ba133845e::t_8f9fba21e503f7 5-14,86
+src/renderer/src/i18n/en-runtime-required.json
+  s_8c991ba133845e::t_53f1bfbc648a91 767
+src/shared/plugins/languages/protected-copy-keys.json
+  s_8c991ba133845e::t_062f9192a47689 273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "3481add3660d1eb3449e44901f429db072c99981",
+  "prompts": {},
+  "sessions": {
+    "s_8c991ba133845e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282df-69f6-7ea1-855b-4ab563a67f66",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "波儿与傲天 <oncwnuKk9-5XKqllib125Sk_K4Hg@git.weixin.qq.com>"
+    }
+  }
+}
