@@ -1,0 +1,95 @@
+resources/plugins/types/orca-host.d.ts
+  s_8c991ba133845e::t_57b815fb5da829 55-60
+src/main/sqlite/node-sqlite-statement.ts
+  s_8c991ba133845e::t_432cb8fbc5b2e0 76-77,83-88,102,126,145,162
+src/main/sqlite/sync-database-portability.test.ts
+  s_8c991ba133845e::t_2cdc5ea45f6bb2 68-73
+src/main/acp/launch/acp-launch-command.test.ts
+  s_8c991ba133845e::t_24442434955f6b 235-266
+src/main/sqlite/sync-database.ts
+  s_8c991ba133845e::t_432cb8fbc5b2e0 195-199,201,205-206
+src/main/bots/bot-session-instructions-each-start.test.ts
+  s_8c991ba133845e::t_677846fb4e95b9 47-48
+src/main/acp/launch/acp-launch-command.ts
+  s_8c991ba133845e::t_b3f05a2687ab70 77-78,108-109
+  s_8c991ba133845e::t_d7f64a35304381 31
+  s_8c991ba133845e::t_1369c44336f709 42-43,46-47
+docs/reference/plugin-catalog.md
+  s_8c991ba133845e::t_7df71585c28a2f 66
+docs/reference/plugin-host-api.md
+  s_8c991ba133845e::t_e7e1efc20b2bc7 18,83-90
+docs/reference/plugin-manifest.md
+  s_8c991ba133845e::t_5f7c623bca525f 254
+docs/schemas/plugins/orca-catalog.v2.schema.json
+  s_8c991ba133845e::t_bec9ae7f9de818 352,361
+docs/schemas/plugins/orca-plugin.v2.schema.json
+  s_8c991ba133845e::t_f98c225052388b 1705,1725
+examples/plugins/custom-acp/README.md
+  s_8c991ba133845e::t_65a7936ce90d1e 1-12
+examples/plugins/custom-acp/orca-plugin.json
+  s_8c991ba133845e::t_1bdee078502ac5 1-23
+examples/plugins/custom-acp/src/panel.tsx
+  s_8c991ba133845e::t_2ce4e902441ce8 1-116
+examples/plugins/custom-acp/tsconfig.json
+  s_8c991ba133845e::t_50b00bb5487280 1-4
+examples/plugins/custom-acp/worker/main.mjs
+  s_8c991ba133845e::t_0d187f111b0c4a 1-27
+src/main/acp/launch/acp-launch-registry.ts
+  s_8c991ba133845e::t_29bb2ba2f9af78 54,207
+src/main/custom-acp/custom-acp-launch-spec.ts
+  s_8c991ba133845e::t_15927a981650e9 1-40
+src/main/plugins/workers/host-api/plugin-host-custom-acp-binding.test.ts
+  s_8c991ba133845e::t_71f95620743b35 1-58
+src/main/plugins/workers/host-api/plugin-host-custom-acp-binding.ts
+  s_8c991ba133845e::t_c4f94a951f2f21 1-43
+src/main/plugins/workers/host-api/plugin-host-method-bindings.ts
+  s_8c991ba133845e::t_b953906748f68c 33,282-283
+src/renderer/src/lib/agent-catalog/agent-catalog-entries-secondary.ts
+  s_8c991ba133845e::t_424bc99e5e9b1b 6-11
+src/shared/agent-launch/catalog/tui-agent-config.ts
+  s_8c991ba133845e::t_2d1b716d9170fc 58
+src/shared/agent-launch/catalog/tui-agent-display-names.ts
+  s_8c991ba133845e::t_95b6800b4cfdfd 51-52
+src/shared/agent-launch/catalog/tui-agent-selection.ts
+  s_8c991ba133845e::t_2b9f02175b674d 71-72
+src/shared/agent-launch/catalog/tui-agent.ts
+  s_8c991ba133845e::t_dafb88b823175f 49
+src/shared/agent-launch/permissions/agent-chat-permission-support.test.ts
+  s_8c991ba133845e::t_f3dc52deb9fac2 38-39,60
+src/shared/agent-launch/permissions/agent-chat-permission-support.ts
+  s_8c991ba133845e::t_13827c7de2264d 59-60,100-101
+src/shared/agent-status/identity/agent-kind.ts
+  s_8c991ba133845e::t_4c7c06ae0a895c 54,58-60
+src/shared/agent-status/presentation/agent-type-icon-agent.ts
+  s_8c991ba133845e::t_34cda4af7e8e51 53-54
+src/shared/bots/bot-agents.ts
+  s_8c991ba133845e::t_6293c9d9935efa 33-34
+src/shared/native-chat/input/commands/native-chat-agent-profiles.ts
+  s_8c991ba133845e::t_170be384a881de 166-167
+src/shared/plugins/capabilities/plugin-capabilities.ts
+  s_8c991ba133845e::t_66c33903e91e1c 21,43,87
+src/shared/plugins/workers/plugin-host-api-custom-acp.ts
+  s_8c991ba133845e::t_cb06ecab0cb2f4 1-29
+src/shared/plugins/workers/plugin-host-api.ts
+  s_8c991ba133845e::t_c6eda9e437d20c 7-8,156
+src/shared/plugins/workers/plugin-host-frame-methods.ts
+  s_8c991ba133845e::t_3b8e0b99f85a9e 1-12
+src/shared/skills/installation/skills-cli-agent-keys.ts
+  s_8c991ba133845e::t_63f91e093bb2f8 56-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "933fa4cdb3ebcef488c7990d05785ecbace5d3a0",
+  "prompts": {},
+  "sessions": {
+    "s_8c991ba133845e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282df-69f6-7ea1-855b-4ab563a67f66",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "波儿与傲天 <oncwnuKk9-5XKqllib125Sk_K4Hg@git.weixin.qq.com>"
+    }
+  }
+}

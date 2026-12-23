@@ -1,0 +1,21 @@
+src/main/sqlite/sync-database.ts
+  s_8c991ba133845e::t_16fdedfad06db9 196,200
+src/main/sqlite/node-sqlite-statement.ts
+  s_8c991ba133845e::t_16fdedfad06db9 76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "76d0194082e9c45976a3f59b0ee04d4d23d55bb8",
+  "prompts": {},
+  "sessions": {
+    "s_8c991ba133845e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282df-69f6-7ea1-855b-4ab563a67f66",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "波儿与傲天 <oncwnuKk9-5XKqllib125Sk_K4Hg@git.weixin.qq.com>"
+    }
+  }
+}
